@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/afunne">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Web%2C+apps+%26+mobile;C%23+%2F+.NET+%C2%B7+React+%C2%B7+TypeScript;From+the+database+to+the+UI" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=680&lines=Web%2C+apps+%26+mobile;C%23+%2F+.NET+%C2%B7+React+%C2%B7+TypeScript;From+the+database+to+the+UI" alt="Typing SVG" />
   </a>
 </p>
 
