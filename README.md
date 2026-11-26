@@ -1,42 +1,81 @@
-<h1 align="center">Hi, I'm Hussein</h1>
-<h3 align="center">Junior software developer · web, apps &amp; mobile · student at TTHK (Tehno College), Estonia</h3>
+<p align="center">
+  <img src="assets/banner.jpg" alt="Banner" width="100%" />
+</p>
+
+<h1 align="center">Hi <img src="https://api.iconify.design/lucide/hand.svg?color=%2358a6ff" height="32" align="center" />, I'm Hussein</h1>
 
 ---
 
-<h3><img src="https://api.iconify.design/lucide/user.svg?color=%2358a6ff" height="22" align="center" />&nbsp; About me</h3>
+<h3 align="center">Junior Software Developer</h3>
 
-- I build **websites**, **web apps** and **mobile apps** - from the database to the UI
-- Most of my projects are in **C# / .NET** - ASP.NET Core web apps and APIs, .NET MAUI mobile apps and WinForms desktop apps
-- On the web side I use **React + TypeScript**, **Node.js**, **PHP** and **WordPress**
-- Currently working on **yourCosmos** - my final project, a dashboard for creating stories, worlds and lore
-- On the side I make **Roblox games** in Roblox Studio (Luau)
-- Also into networking &amp; VMs - pfSense, Ubuntu servers, DHCP/DNS labs in VMware
+<p align="center">
+  <a href="https://github.com/afunne">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Web%2C+apps+%26+mobile;C%23+%2F+.NET+%C2%B7+React+%C2%B7+TypeScript;From+the+database+to+the+UI" alt="Typing SVG" />
+  </a>
+</p>
 
----
-
-<h3><img src="https://api.iconify.design/lucide/globe.svg?color=%2358a6ff" height="22" align="center" />&nbsp; My websites</h3>
-
-- <a href="https://khusseintakhmazov24.thkit.ee/"><img src="https://img.shields.io/badge/Homepage-0E75B6?style=for-the-badge&logo=html5&logoColor=white" alt="Homepage" align="center" /></a>&nbsp; My main site - works, media and about me
-- <a href="https://khusseintakhmazov24.thkit.ee/wp/"><img src="https://img.shields.io/badge/WordPress%20Portfolio%20ET-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress portfolio (ET)" align="center" /></a>&nbsp; School work and blog posts in Estonian
-- <a href="https://khusseintakhmazov24.thkit.ee/wp/eng/"><img src="https://img.shields.io/badge/WordPress%20Portfolio%20EN-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress portfolio (EN)" align="center" /></a>&nbsp; The same portfolio in English
-- <a href="https://khusseintakhmazov24.thkit.ee/veebPHP/"><img src="https://img.shields.io/badge/PHP%20Site-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP site" align="center" /></a>&nbsp; My PHP &amp; MySQL site
+<p align="center">Student at TTHK (Tehno College), Estonia · building websites, web apps and mobile apps.</p>
 
 ---
 
-<h3><img src="https://api.iconify.design/lucide/code.svg?color=%2358a6ff" height="22" align="center" />&nbsp; Languages &amp; tools</h3>
+<h2 align="center"><img src="https://api.iconify.design/lucide/user.svg?color=%2358a6ff" height="26" align="center" />&nbsp; About Me</h2>
 
-| Category | Icons | Also |
-|---|---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=cs,ts,js,php,py,lua,html,css&theme=dark" height="34" /> | XML/XSLT |
-| **Frameworks** | <img src="https://skillicons.dev/icons?i=dotnet,react,vite,nodejs,express,wordpress&theme=dark" height="34" /> | .NET MAUI, WinForms, Entity Framework Core |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres&theme=dark" height="34" /> | Microsoft SQL Server |
-| **Testing &amp; APIs** | <img src="https://skillicons.dev/icons?i=selenium&theme=dark" height="34" /> | xUnit, JWT auth, Swagger |
-| **Tools** | <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,figma,notion,robloxstudio&theme=dark" height="34" /> | Leaflet |
-| **Systems** | <img src="https://skillicons.dev/icons?i=windows,ubuntu&theme=dark" height="34" /> | VMware Workstation, pfSense |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.png" />
+  <img src="assets/profile-dark.png" alt="·ω·" width="260" align="right" />
+</picture>
+
+**Hussein** here — a junior software developer and student at **TTHK (Tehno College)** in Estonia.
+
+I build **websites**, **web apps** and **mobile apps** — from the database to the UI. Most of my projects are in **C# / .NET**: ASP.NET Core web apps and APIs, **.NET MAUI** mobile apps and **WinForms** desktop apps. On the web side I use **React + TypeScript**, **Node.js**, **PHP** and **WordPress**.
+
+Currently working on **yourCosmos** — my final project, a dashboard for creating stories, worlds and lore.
+
+On the side I make **Roblox games** in Roblox Studio (Luau), and I'm into networking &amp; VMs — pfSense, Ubuntu servers, DHCP/DNS labs in VMware.
+
+<br clear="right" />
 
 ---
 
-<h3><img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%2358a6ff" height="22" align="center" />&nbsp; Projects</h3>
+<h2 align="center"><img src="https://api.iconify.design/lucide/handshake.svg?color=%2358a6ff" height="26" align="center" />&nbsp; Connect</h2>
+
+<p align="center">
+  <a href="https://github.com/afunne"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="48" alt="GitHub" /></a>&nbsp;
+  <a href="mailto:tahmazovhussejn@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="48" alt="Email" /></a>&nbsp;
+  <a href="https://khusseintakhmazov24.thkit.ee/"><img src="https://skillicons.dev/icons?i=html&theme=dark" height="48" alt="Homepage" /></a>&nbsp;
+  <a href="https://khusseintakhmazov24.thkit.ee/wp/eng/"><img src="https://skillicons.dev/icons?i=wordpress&theme=dark" height="48" alt="WordPress portfolio" /></a>
+</p>
+
+---
+
+<h2 align="center"><img src="https://api.iconify.design/lucide/globe.svg?color=%2358a6ff" height="26" align="center" />&nbsp; My Websites</h2>
+
+<p align="center">
+  <a href="https://khusseintakhmazov24.thkit.ee/"><img src="https://img.shields.io/badge/Homepage-0E75B6?style=for-the-badge&logo=html5&logoColor=white" alt="Homepage" /></a>
+  <a href="https://khusseintakhmazov24.thkit.ee/wp/"><img src="https://img.shields.io/badge/Portfolio%20ET-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress portfolio (ET)" /></a>
+  <a href="https://khusseintakhmazov24.thkit.ee/wp/eng/"><img src="https://img.shields.io/badge/Portfolio%20EN-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress portfolio (EN)" /></a>
+  <a href="https://khusseintakhmazov24.thkit.ee/veebPHP/"><img src="https://img.shields.io/badge/PHP%20Site-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP site" /></a>
+</p>
+
+<p align="center"><sub>Main site · school work &amp; blog (Estonian) · same portfolio in English · PHP &amp; MySQL site</sub></p>
+
+---
+
+<h2 align="center"><img src="https://api.iconify.design/lucide/code.svg?color=%2358a6ff" height="26" align="center" />&nbsp; Tech Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,vite,nodejs,express,php,wordpress,py,lua&theme=dark" alt="Languages and frameworks" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,mysql,sqlite,postgres,selenium,visualstudio,vscode,git,github,figma,notion,robloxstudio,windows,ubuntu&theme=dark" alt="Databases, tools and systems" />
+</p>
+
+<p align="center"><sub>Also: .NET MAUI · WinForms · Entity Framework Core · Microsoft SQL Server · XML/XSLT · xUnit · JWT auth · Swagger · Leaflet · VMware Workstation · pfSense</sub></p>
+
+---
+
+<h2 align="center"><img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%2358a6ff" height="26" align="center" />&nbsp; Projects</h2>
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -55,6 +94,16 @@
 
 ---
 
-<h3><img src="https://api.iconify.design/lucide/mail.svg?color=%2358a6ff" height="22" align="center" />&nbsp; Contact me</h3>
+<h2 align="center"><img src="https://api.iconify.design/lucide/chart-column.svg?color=%2358a6ff" height="26" align="center" />&nbsp; GitHub Stats</h2>
 
-<a href="mailto:tahmazovhussejn@gmail.com"><img src="https://img.shields.io/badge/tahmazovhussejn%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="tahmazovhussejn@gmail.com" /></a>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=afunne&theme=github-dark-blue&hide_border=true&border_radius=10" alt="GitHub streak" />
+</p>
+
+---
+
+<h2 align="center"><img src="https://api.iconify.design/lucide/activity.svg?color=%2358a6ff" height="26" align="center" />&nbsp; Activity Graph</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=afunne&theme=github-compact&hide_border=true&radius=10" alt="Activity graph" width="100%" />
+</p>
