@@ -2,7 +2,7 @@
   <img src="assets/banner.jpg" alt="Banner" width="100%" />
 </p>
 
-<h1 align="center">Hi <img src="https://api.iconify.design/lucide/hand.svg?color=%2358a6ff" height="32" align="center" />, I'm Hussein</h1>
+<h1 align="center">Hi, I'm Hussein :3</h1>
 
 ---
 
