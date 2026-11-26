@@ -14,7 +14,7 @@
   </a>
 </p>
 
-<p align="center">Student at TTHK (Tehno College), Estonia · building websites, web apps and mobile apps.</p>
+<p align="center">Student at TTHK (Tehno College), Estonia | building websites, web apps and mobile apps.</p>
 
 ---
 
@@ -26,13 +26,13 @@
   <img src="assets/profile-dark.png" alt="·ω·" width="260" align="right" />
 </picture>
 
-**Hussein** here — a junior software developer and student at **TTHK (Tehno College)** in Estonia.
+**Hussein** here - a junior software developer and student at **TTHK (Tehno College)** in Estonia.
 
-I build **websites**, **web apps** and **mobile apps** — from the database to the UI. Most of my projects are in **C# / .NET**: ASP.NET Core web apps and APIs, **.NET MAUI** mobile apps and **WinForms** desktop apps. On the web side I use **React + TypeScript**, **Node.js**, **PHP** and **WordPress**.
+I build **websites**, **web apps** and **mobile apps** - from the database to the UI. Most of my projects are in **C# / .NET**: ASP.NET Core web apps and APIs, **.NET MAUI** mobile apps and **WinForms** desktop apps. On the web side I use **React + TypeScript**, **Node.js**, **PHP** and **WordPress**.
 
-Currently working on **yourCosmos** — my final project, a dashboard for creating stories, worlds and lore.
+Currently working on **yourCosmos** - my final project, a dashboard for creating stories, worlds and lore.
 
-On the side I make **Roblox games** in Roblox Studio (Luau), and I'm into networking &amp; VMs — pfSense, Ubuntu servers, DHCP/DNS labs in VMware.
+On the side I make **Roblox games** in Roblox Studio (Luau), and I'm into networking &amp; VMs - pfSense, Ubuntu servers, DHCP/DNS labs in VMware.
 
 <br clear="right" />
 
@@ -58,7 +58,7 @@ On the side I make **Roblox games** in Roblox Studio (Luau), and I'm into networ
   <a href="https://khusseintakhmazov24.thkit.ee/veebPHP/"><img src="https://img.shields.io/badge/PHP%20Site-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP site" /></a>
 </p>
 
-<p align="center"><sub>Main site · school work &amp; blog (Estonian) · same portfolio in English · PHP &amp; MySQL site</sub></p>
+<p align="center"><sub>Main site | school work &amp; blog (Estonian) | same portfolio in English | PHP &amp; MySQL site</sub></p>
 
 ---
 
@@ -71,7 +71,7 @@ On the side I make **Roblox games** in Roblox Studio (Luau), and I'm into networ
   <img src="https://skillicons.dev/icons?i=html,css,mysql,sqlite,postgres,selenium,visualstudio,vscode,git,github,figma,notion,robloxstudio,windows,ubuntu&theme=dark" alt="Databases, tools and systems" />
 </p>
 
-<p align="center"><sub>Also: .NET MAUI · WinForms · Entity Framework Core · Microsoft SQL Server · XML/XSLT · xUnit · JWT auth · Swagger · Leaflet · VMware Workstation · pfSense</sub></p>
+<p align="center"><sub>Also: .NET MAUI | WinForms | Entity Framework Core | Microsoft SQL Server | XML/XSLT | xUnit | JWT auth | Swagger | Leaflet | VMware Workstation | pfSense</sub></p>
 
 ---
 
